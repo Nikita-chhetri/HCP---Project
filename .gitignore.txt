@@ -1,0 +1,15 @@
+# Ignore SSIS user-specific settings
+*.user
+*.dtproj.user
+
+# Ignore Power BI temporary files
+*.pbit
+*.pbix.pbt
+
+# Ignore SQL Server log files and temp data
+*.log
+*.tmp
+
+# Ignore system files
+Thumbs.db
+.DS_Store
